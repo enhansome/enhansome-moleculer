@@ -192,7 +192,7 @@
                 "open_issues": 128,
                 "owner": "msgbyte",
                 "repo": "tailchat",
-                "stars": 3650,
+                "stars": 3649,
                 "topics": [
                   "bot",
                   "discord",
@@ -323,7 +323,7 @@
                 "id": 194494832,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-19T19:00:56Z",
+                "last_commit": "2026-11-29T20:48:25Z",
                 "open_issues": 1,
                 "owner": "StretchShop",
                 "repo": "StretchShop",
@@ -2955,7 +2955,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:23:52.144Z",
+    "last_updated": "2026-11-30T08:16:52.706Z",
     "original_repository_info": {
       "archived": false,
       "description": ":rocket: A list of awesome things related to Moleculer microservices framework",
