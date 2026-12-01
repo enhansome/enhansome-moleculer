@@ -192,7 +192,7 @@
                 "open_issues": 128,
                 "owner": "msgbyte",
                 "repo": "tailchat",
-                "stars": 3649,
+                "stars": 3652,
                 "topics": [
                   "bot",
                   "discord",
@@ -2835,8 +2835,8 @@
             "id": 700327601,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:52:21Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-01T03:53:28Z",
+            "open_issues": 17,
             "owner": "spailybot",
             "repo": "moleculer-auto-openapi",
             "stars": 4,
@@ -2955,7 +2955,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T08:16:52.706Z",
+    "last_updated": "2026-12-01T16:01:38.795Z",
     "original_repository_info": {
       "archived": false,
       "description": ":rocket: A list of awesome things related to Moleculer microservices framework",
