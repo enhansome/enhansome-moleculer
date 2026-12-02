@@ -355,7 +355,7 @@
                 "open_issues": 92,
                 "owner": "derekbar90",
                 "repo": "catalyst",
-                "stars": 62,
+                "stars": 63,
                 "topics": [
                   "boilerplate",
                   "catalyst",
@@ -2445,7 +2445,7 @@
                 "open_issues": 217,
                 "owner": "hapijs",
                 "repo": "joi",
-                "stars": 21165,
+                "stars": 21166,
                 "topics": [
                   "hapi",
                   "javascript",
@@ -2835,7 +2835,7 @@
             "id": 700327601,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:53:28Z",
+            "last_commit": "2026-12-02T19:11:18Z",
             "open_issues": 17,
             "owner": "spailybot",
             "repo": "moleculer-auto-openapi",
@@ -2955,7 +2955,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:01:38.795Z",
+    "last_updated": "2026-12-02T21:31:01.587Z",
     "original_repository_info": {
       "archived": false,
       "description": ":rocket: A list of awesome things related to Moleculer microservices framework",
